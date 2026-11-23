@@ -1,8 +1,8 @@
-version = "0.1.0-alpha.16"
+version = "0.2.1"
 
 [files]
-".agents/skills/auto/SKILL.md" = "4a319d1cb4d62b8ff59d61039fc31ff6246d2fcc4e1783fe0fe8f12271d6d0b1"
-".agents/skills/autonomous/SKILL.md" = "e436f424bdc05e6570d3aa2eeff49f91cb65a29dadeae835a077004a1f46c077"
+".agents/skills/auto/SKILL.md" = "0822fdcdb11e168b0442fb3ba53c75d7450a89d55c84c6283a000a19cc28cffd"
+".agents/skills/autonomous/SKILL.md" = "eff02fec253a19dcc477c8975e2528dea0d97074ffe725a7ca22b9c14dde64a5"
 ".agents/skills/milestone/SKILL.md" = "b19fbe195b437314ee315c25ea222db2bfd812b0ec5ed27a92c1fe065e87b663"
 ".agents/skills/progress/SKILL.md" = "92fb495d1648cf4022ae8e6f903c3527cea8fe012dfb90b7823e6f315046b54c"
-".agents/skills/resume/SKILL.md" = "0c5f23db031d918c9ad0705e14be8b065a7166d47337ad2ca91911d202db27dc"
+".agents/skills/resume/SKILL.md" = "d4d38b3b20d1b5d63b112de7ec078b777d36b30920902cedd28b2d97866b545e"

@@ -28,3 +28,8 @@ openspec_command = []
 archive = false
 push = false
 publish = false
+
+# 按工作包类型选模型（spec-autonomous 0.2.1+）：实现和审计用 Sonnet，规划和修复保持默认模型。
+[host.models]
+implement = "sonnet"
+audit = "sonnet"
